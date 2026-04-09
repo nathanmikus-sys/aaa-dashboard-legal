@@ -64,4 +64,4 @@ This EULA, together with the [Privacy Policy](PRIVACY.md) and [Terms of Service]
 **Nathan Mikus**
 AAA Steel Fabricators (Bison Steel, LLC)
 Deerfield Beach, Florida
-*(contact email: see repository README)*
+nathan.mikus@gmail.com

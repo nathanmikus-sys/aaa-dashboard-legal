@@ -66,4 +66,4 @@ These terms are governed by the laws of the State of Florida, United States.
 **Nathan Mikus**
 AAA Steel Fabricators (Bison Steel, LLC)
 Deerfield Beach, Florida
-*(contact email: see repository README)*
+nathan.mikus@gmail.com

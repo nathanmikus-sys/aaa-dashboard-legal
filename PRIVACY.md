@@ -83,4 +83,4 @@ Questions about this policy should be directed to:
 **Nathan Mikus**
 AAA Steel Fabricators (Bison Steel, LLC)
 Deerfield Beach, Florida
-*(contact email: see repository README)*
+nathan.mikus@gmail.com
